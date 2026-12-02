@@ -54,3 +54,15 @@ footer { max-width: 680px; margin: 0 auto; padding: 0 16px 48px; color: var(--mu
   .phones img { border-radius: 20px; border-width: 3px; }
   .hero .phones .center { transform: translateY(-12px); }
 }
+
+/* Kits */
+.kits { max-width: 680px; margin: 72px auto 0; }
+.kit-list { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+.kit-list a { display: block; background: var(--card); border-radius: 16px; padding: 16px 18px; color: var(--fg); text-decoration: none; }
+.kit-list a:hover { outline: 2px solid var(--accent); }
+.kit-list span { display: block; color: var(--muted); font-size: .9rem; }
+.kit-facts { padding-left: 1.2em; }
+.kit-facts li { margin: 6px 0; }
+.kit-steps { font-weight: 600; }
+.kit-hero h1 { font-size: clamp(2rem, 6vw, 3.4rem); }
+@media (max-width: 600px) { .kit-list { grid-template-columns: 1fr; } }
